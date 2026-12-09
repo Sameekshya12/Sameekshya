@@ -4,210 +4,65 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sameekshya Kar</title>
-<meta name="description" content="Sameekshya Kar is a life sciences student working in neuroscience, currently a scientific intern at the Institute of Science and Technology Austria (ISTA).">
+<meta name="description" content="Sameekshya Kar studies how neural circuits drive innate behavior using advanced experimental techniques. Scientific intern at ISTA, Vienna.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧠</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{
-  --bg:#f6f7fc; --card:#ffffff; --ink:#141b34; --muted:#5a6384; --line:#e1e4f2;
-  --violet:#5b4fd6; --teal:#0e9f8e; --rose:#d6407a; --amber:#c98a0b;
-  --hero:#0f1736;
-  --head:"Fraunces",Georgia,serif; --body:"Outfit",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
-}
-@media (prefers-color-scheme:dark){
-  :root{--bg:#0c1126; --card:#151c3a; --ink:#eceffa; --muted:#a2abc9; --line:#262f55;
-        --violet:#9a90ff; --teal:#43d4c1; --rose:#ff7fb0; --amber:#f0b84a; --hero:#080c1c;}
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:4rem}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.65 var(--body)}
-a{color:var(--violet);text-underline-offset:3px}
-a:focus-visible,summary:focus-visible{outline:2px solid var(--violet);outline-offset:3px;border-radius:4px}
-.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.top ul{list-style:none;margin:0 auto;padding:.7rem 1.25rem;max-width:1040px;display:flex;gap:.4rem 1.3rem;overflow-x:auto;white-space:nowrap}
-.top a{color:var(--ink);text-decoration:none;font-weight:500;font-size:.95rem}
-.top a:hover{color:var(--violet)}
-.hero{background:var(--hero);color:#f1f3ff;position:relative;overflow:hidden}
-.hero svg{position:absolute;inset:0;width:100%;height:100%;opacity:.9}
-.hero .in{position:relative;max-width:1040px;margin:0 auto;padding:clamp(3.5rem,9vw,7rem) 1.25rem clamp(3rem,7vw,5rem)}
-h1{font:700 clamp(3rem,10vw,6.2rem)/.95 var(--head);letter-spacing:-.03em;margin:0 0 1.2rem}
-.hero p{max-width:34rem;font-size:1.2rem;color:#c6cbe6;margin:0 0 1.8rem}
-.btns{display:flex;flex-wrap:wrap;gap:.7rem}
-.btn{display:inline-block;padding:.6rem 1.15rem;border-radius:999px;text-decoration:none;font-weight:500;border:1.5px solid #8f98d8;color:#f1f3ff}
-.btn:hover{background:#f1f3ff;color:#0f1736}
-.btn.main{background:#7ee0d0;border-color:#7ee0d0;color:#0f1736}
-.btn.main:hover{background:#fff;border-color:#fff}
-.node{animation:pulse 4s ease-in-out infinite}
-@keyframes pulse{50%{opacity:.35}}
-@media (prefers-reduced-motion:reduce){.node{animation:none}html{scroll-behavior:auto}}
-main{max-width:1040px;margin:0 auto;padding:0 1.25rem}
-section{padding:3.5rem 0 0}
-h2{font:700 clamp(1.8rem,4vw,2.4rem)/1.1 var(--head);margin:0 0 1.5rem;display:flex;align-items:center;gap:.8rem}
-h2::before{content:"";width:2.2rem;height:.5rem;border-radius:99px;background:var(--c,var(--violet))}
-#research{--c:var(--violet)} #education{--c:var(--teal)} #awards{--c:var(--amber)} #workshops{--c:var(--rose)} #skills{--c:var(--teal)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:1.25rem}
-.card{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--c);border-radius:14px;padding:1.4rem 1.5rem}
-.chip{display:inline-block;font-size:.82rem;font-weight:600;padding:.2rem .7rem;border-radius:99px;background:color-mix(in srgb,var(--c) 16%,transparent);color:var(--ink)}
-.card h3{font:700 1.3rem/1.25 var(--head);margin:.7rem 0 .2rem}
-.where{color:var(--muted);font-size:.95rem;margin:0 0 .6rem}
-.card ul{margin:0;padding-left:1.1rem}
-.card li{margin:.35rem 0}
-.now{--c:var(--rose)}
-.edu{border-left:3px solid var(--teal);margin-left:.5rem;padding-left:1.6rem}
-.edu .e{position:relative;margin-bottom:1.6rem}
-.edu .e::before{content:"";position:absolute;left:calc(-1.6rem - 8px);top:.45rem;width:13px;height:13px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px var(--bg)}
-.edu h3{font:700 1.2rem/1.3 var(--head);margin:0}
-.edu .d{color:var(--teal);font-weight:600;font-size:.92rem}
-.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1rem}
-.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem}
-.tile b{display:block;font:700 1.5rem/1 var(--head);color:var(--amber);margin-bottom:.4rem}
-.tile.big{border-color:var(--amber);background:color-mix(in srgb,var(--amber) 10%,var(--card))}
-details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;padding:.9rem 1.2rem}
-summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:1rem}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";color:var(--rose);font-size:1.4rem;line-height:1}
-details[open] summary::after{content:"−"}
-summary span{font-weight:400;color:var(--muted);font-size:.9rem;white-space:nowrap}
-details p{margin:.6rem 0 0}
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:1.25rem}
-.skills h3{font:700 1.1rem/1.2 var(--head);margin:0 0 .7rem}
-.tags{display:flex;flex-wrap:wrap;gap:.4rem}
-.tags span{font-size:.9rem;padding:.25rem .7rem;border-radius:99px;border:1px solid var(--line);background:var(--bg)}
-footer{max-width:1040px;margin:4rem auto 0;padding:1.5rem 1.25rem 2.5rem;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<nav class="top" aria-label="Sections">
-  <ul>
-    <li><a href="#research">Research</a></li>
-    <li><a href="#education">Education</a></li>
-    <li><a href="#awards">Awards</a></li>
-    <li><a href="#workshops">Workshops</a></li>
-    <li><a href="#skills">Skills</a></li>
-  </ul>
-</nav>
-
+<nav class="top" aria-label="Pages"><ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="research.html">Research</a></li><li><a href="education.html">Education</a></li><li><a href="awards.html">Awards</a></li><li><a href="training.html">Workshops and skills</a></li></ul></nav>
 <header class="hero">
-  <svg viewBox="0 0 1000 420" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
-    <g stroke="#6f7ad0" stroke-width="1.2" opacity=".55" fill="none">
-      <path d="M560 90L690 150L820 70M690 150L760 270L900 230M760 270L640 340L560 260L690 150M560 260L470 170L560 90M820 70L900 230M640 340L790 380M900 230L960 330"/>
-    </g>
-    <g fill="#7ee0d0">
-      <circle class="node" cx="560" cy="90" r="7"/><circle class="node" cx="690" cy="150" r="10" style="animation-delay:-1s"/>
-      <circle class="node" cx="760" cy="270" r="8" style="animation-delay:-2s"/><circle class="node" cx="560" cy="260" r="6" style="animation-delay:-3s"/>
-      <circle class="node" cx="900" cy="230" r="7" style="animation-delay:-1.5s"/>
-    </g>
-    <g fill="#ff8fbb">
-      <circle class="node" cx="820" cy="70" r="6" style="animation-delay:-2.5s"/><circle class="node" cx="470" cy="170" r="5" style="animation-delay:-.5s"/>
-      <circle class="node" cx="640" cy="340" r="8" style="animation-delay:-3.5s"/><circle class="node" cx="790" cy="380" r="5"/><circle class="node" cx="960" cy="330" r="6" style="animation-delay:-2s"/>
-    </g>
-  </svg>
+  <svg viewBox="0 0 560 400" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+  <defs><clipPath id="fov"><circle cx="125" cy="150" r="108"/></clipPath>
+  <filter id="gl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3.5"/></filter></defs>
+  <circle cx="125" cy="150" r="108" fill="#070c20"/>
+  <g clip-path="url(#fov)">
+    <g stroke="#6f7ad0" stroke-width="1.1" fill="none" opacity=".55"><path d="M148 195Q148 215 154 230"/><path d="M148 195Q157 183 161 159"/><path d="M189 202Q176 200 148 195"/><path d="M189 202Q169 215 154 230"/><path d="M52 144Q54 130 43 110"/><path d="M52 144Q66 127 87 124"/><path d="M103 75Q90 79 71 90"/><path d="M103 75Q114 88 121 111"/><path d="M84 228Q92 211 95 196"/><path d="M84 228Q107 228 119 223"/><path d="M195 95Q186 103 170 121"/><path d="M195 95Q173 96 149 90"/><path d="M149 90Q134 103 121 111"/><path d="M149 90Q153 103 170 121"/><path d="M87 124Q112 113 121 111"/><path d="M87 124Q87 114 71 90"/><path d="M107 159Q105 171 95 196"/><path d="M107 159Q91 145 87 124"/><path d="M51 197Q69 199 95 196"/><path d="M51 197Q72 218 84 228"/><path d="M205 158Q177 158 161 159"/><path d="M205 158Q194 174 189 202"/><path d="M170 121Q175 109 195 95"/><path d="M170 121Q155 108 149 90"/><path d="M121 111Q133 101 149 90"/><path d="M121 111Q111 111 87 124"/><path d="M161 159Q148 176 148 195"/><path d="M161 159Q173 146 170 121"/><path d="M71 90Q60 103 43 110"/><path d="M71 90Q83 80 103 75"/><path d="M119 223Q143 220 154 230"/><path d="M119 223Q108 219 84 228"/><path d="M95 196Q90 219 84 228"/><path d="M95 196Q111 216 119 223"/><path d="M154 230Q148 207 148 195"/><path d="M154 230Q139 230 119 223"/><path d="M43 110Q58 102 71 90"/><path d="M43 110Q51 123 52 144"/></g>
+    <g filter="url(#gl)" opacity=".75"><path d="M148 195q8 -8 12 -3" stroke="#7ee0d0" stroke-width="1.4" fill="none" opacity=".8"/><path d="M148 195q-0 9 -13 -11" stroke="#7ee0d0" stroke-width="1.4" fill="none" opacity=".8"/><path d="M148 195q1 -9 11 -5" stroke="#7ee0d0" stroke-width="1.4" fill="none" opacity=".8"/><circle cx="148" cy="195" r="5.6" fill="#7ee0d0"/><path d="M189 202q-2 6 7 11" stroke="#ff8fbb" stroke-width="1.4" fill="none" opacity=".8"/><path d="M189 202q-2 2 10 11" stroke="#ff8fbb" stroke-width="1.4" fill="none" opacity=".8"/><path d="M189 202q-6 -5 -13 -9" stroke="#ff8fbb" stroke-width="1.4" fill="none" opacity=".8"/><circle cx="189" cy="202" r="4.8" fill="#ff8fbb"/><path d="M52 144q4 2 7 14" stroke="#ff8fbb" stroke-width="1.4" fill="none" opacity=".8"/><path d="M52 144q-5 -9 -2 -7" stroke="#ff8fbb" stroke-width="1.4" fill="none" opacity=".8"/><path d="M52 144q-4 8 10 5" stroke="#ff8fbb" stroke-width="1.4" fill="none" opacity=".8"/><circle cx="52" cy="144" r="4.8" fill="#ff8fbb"/><path d="M103 75q-5 1 -2 9" stroke="#ff8fbb" stroke-width="1.4" fill="none" opacity=".8"/><path d="M103 75q2 8 4 -14" stroke="#ff8fbb" stroke-width="1.4" fill="none" opacity=".8"/><path d="M103 75q-2 -4 12 4" stroke="#ff8fbb" stroke-width="1.4" fill="none" opacity=".8"/><circle cx="103" cy="75" r="5.6" fill="#ff8fbb"/><path d="M84 228q-4 -3 3 14" stroke="#f0b84a" stroke-width="1.4" fill="none" opacity=".8"/><path d="M84 228q4 1 -9 -12" stroke="#f0b84a" stroke-width="1.4" fill="none" opacity=".8"/><path d="M84 228q3 -7 -11 -1" stroke="#f0b84a" stroke-width="1.4" fill="none" opacity=".8"/><circle cx="84" cy="228" r="5.8" fill="#f0b84a"/><path d="M195 95q7 0 -7 15" stroke="#ff8fbb" stroke-width="1.4" fill="none" opacity=".8"/><path d="M195 95q0 -7 14 5" stroke="#ff8fbb" stroke-width="1.4" fill="none" opacity=".8"/><path d="M195 95q2 -2 -2 -0" stroke="#ff8fbb" stroke-width="1.4" fill="none" opacity=".8"/><circle cx="195" cy="95" r="4.7" fill="#ff8fbb"/><path d="M149 90q7 8 -0 -9" stroke="#ff8fbb" stroke-width="1.4" fill="none" opacity=".8"/><path d="M149 90q8 -4 -1 -9" stroke="#ff8fbb" stroke-width="1.4" fill="none" opacity=".8"/><path d="M149 90q6 4 -12 8" stroke="#ff8fbb" stroke-width="1.4" fill="none" opacity=".8"/><circle cx="149" cy="90" r="4.6" fill="#ff8fbb"/><path d="M87 124q-8 -4 -3 2" stroke="#ff8fbb" stroke-width="1.4" fill="none" opacity=".8"/><path d="M87 124q-8 -3 -11 -8" stroke="#ff8fbb" stroke-width="1.4" fill="none" opacity=".8"/><path d="M87 124q7 1 7 -3" stroke="#ff8fbb" stroke-width="1.4" fill="none" opacity=".8"/><circle cx="87" cy="124" r="5.8" fill="#ff8fbb"/><path d="M107 159q7 -2 9 9" stroke="#f0b84a" stroke-width="1.4" fill="none" opacity=".8"/><path d="M107 159q-1 5 9 -10" stroke="#f0b84a" stroke-width="1.4" fill="none" opacity=".8"/><path d="M107 159q-8 -0 -6 0" stroke="#f0b84a" stroke-width="1.4" fill="none" opacity=".8"/><circle cx="107" cy="159" r="5.9" fill="#f0b84a"/><path d="M51 197q-5 7 -14 -5" stroke="#9a90ff" stroke-width="1.4" fill="none" opacity=".8"/><path d="M51 197q1 -3 -9 -4" stroke="#9a90ff" stroke-width="1.4" fill="none" opacity=".8"/><path d="M51 197q3 6 10 4" stroke="#9a90ff" stroke-width="1.4" fill="none" opacity=".8"/><circle cx="51" cy="197" r="4.3" fill="#9a90ff"/><path d="M205 158q-0 -2 -11 0" stroke="#9a90ff" stroke-width="1.4" fill="none" opacity=".8"/><path d="M205 158q5 1 15 11" stroke="#9a90ff" stroke-width="1.4" fill="none" opacity=".8"/><path d="M205 158q1 9 14 -13" stroke="#9a90ff" stroke-width="1.4" fill="none" opacity=".8"/><circle cx="205" cy="158" r="5.0" fill="#9a90ff"/><path d="M170 121q6 -8 -0 6" stroke="#9a90ff" stroke-width="1.4" fill="none" opacity=".8"/><path d="M170 121q1 -6 14 -4" stroke="#9a90ff" stroke-width="1.4" fill="none" opacity=".8"/><path d="M170 121q-2 -7 -7 14" stroke="#9a90ff" stroke-width="1.4" fill="none" opacity=".8"/><circle cx="170" cy="121" r="5.9" fill="#9a90ff"/><path d="M121 111q-7 -8 -6 15" stroke="#f0b84a" stroke-width="1.4" fill="none" opacity=".8"/><path d="M121 111q-9 2 7 6" stroke="#f0b84a" stroke-width="1.4" fill="none" opacity=".8"/><path d="M121 111q9 -7 -13 -10" stroke="#f0b84a" stroke-width="1.4" fill="none" opacity=".8"/><circle cx="121" cy="111" r="6.3" fill="#f0b84a"/><path d="M161 159q6 -7 14 -3" stroke="#7ee0d0" stroke-width="1.4" fill="none" opacity=".8"/><path d="M161 159q5 2 -4 -13" stroke="#7ee0d0" stroke-width="1.4" fill="none" opacity=".8"/><path d="M161 159q2 -1 14 -9" stroke="#7ee0d0" stroke-width="1.4" fill="none" opacity=".8"/><circle cx="161" cy="159" r="6.2" fill="#7ee0d0"/><path d="M71 90q-4 -6 -14 -8" stroke="#7ee0d0" stroke-width="1.4" fill="none" opacity=".8"/><path d="M71 90q-4 -2 -10 6" stroke="#7ee0d0" stroke-width="1.4" fill="none" opacity=".8"/><path d="M71 90q7 -8 -4 13" stroke="#7ee0d0" stroke-width="1.4" fill="none" opacity=".8"/><circle cx="71" cy="90" r="5.7" fill="#7ee0d0"/><path d="M119 223q-5 0 -4 8" stroke="#f0b84a" stroke-width="1.4" fill="none" opacity=".8"/><path d="M119 223q-4 2 -9 13" stroke="#f0b84a" stroke-width="1.4" fill="none" opacity=".8"/><path d="M119 223q-5 -5 3 -4" stroke="#f0b84a" stroke-width="1.4" fill="none" opacity=".8"/><circle cx="119" cy="223" r="5.5" fill="#f0b84a"/><path d="M95 196q0 6 12 13" stroke="#f0b84a" stroke-width="1.4" fill="none" opacity=".8"/><path d="M95 196q6 5 -11 2" stroke="#f0b84a" stroke-width="1.4" fill="none" opacity=".8"/><path d="M95 196q6 -8 -1 10" stroke="#f0b84a" stroke-width="1.4" fill="none" opacity=".8"/><circle cx="95" cy="196" r="4.9" fill="#f0b84a"/><path d="M154 230q8 4 3 13" stroke="#9a90ff" stroke-width="1.4" fill="none" opacity=".8"/><path d="M154 230q7 -9 -4 8" stroke="#9a90ff" stroke-width="1.4" fill="none" opacity=".8"/><path d="M154 230q5 6 -1 11" stroke="#9a90ff" stroke-width="1.4" fill="none" opacity=".8"/><circle cx="154" cy="230" r="5.4" fill="#9a90ff"/><path d="M43 110q8 -7 -7 -8" stroke="#9a90ff" stroke-width="1.4" fill="none" opacity=".8"/><path d="M43 110q4 -8 3 -2" stroke="#9a90ff" stroke-width="1.4" fill="none" opacity=".8"/><path d="M43 110q-4 -3 6 -4" stroke="#9a90ff" stroke-width="1.4" fill="none" opacity=".8"/><circle cx="43" cy="110" r="5.2" fill="#9a90ff"/></g><g><path d="M148 195q8 -8 12 -3" stroke="#7ee0d0" stroke-width="1.4" fill="none" opacity=".8"/><path d="M148 195q-0 9 -13 -11" stroke="#7ee0d0" stroke-width="1.4" fill="none" opacity=".8"/><path d="M148 195q1 -9 11 -5" stroke="#7ee0d0" stroke-width="1.4" fill="none" opacity=".8"/><circle cx="148" cy="195" r="5.6" fill="#7ee0d0"/><path d="M189 202q-2 6 7 11" stroke="#ff8fbb" stroke-width="1.4" fill="none" opacity=".8"/><path d="M189 202q-2 2 10 11" stroke="#ff8fbb" stroke-width="1.4" fill="none" opacity=".8"/><path d="M189 202q-6 -5 -13 -9" stroke="#ff8fbb" stroke-width="1.4" fill="none" opacity=".8"/><circle cx="189" cy="202" r="4.8" fill="#ff8fbb"/><path d="M52 144q4 2 7 14" stroke="#ff8fbb" stroke-width="1.4" fill="none" opacity=".8"/><path d="M52 144q-5 -9 -2 -7" stroke="#ff8fbb" stroke-width="1.4" fill="none" opacity=".8"/><path d="M52 144q-4 8 10 5" stroke="#ff8fbb" stroke-width="1.4" fill="none" opacity=".8"/><circle cx="52" cy="144" r="4.8" fill="#ff8fbb"/><path d="M103 75q-5 1 -2 9" stroke="#ff8fbb" stroke-width="1.4" fill="none" opacity=".8"/><path d="M103 75q2 8 4 -14" stroke="#ff8fbb" stroke-width="1.4" fill="none" opacity=".8"/><path d="M103 75q-2 -4 12 4" stroke="#ff8fbb" stroke-width="1.4" fill="none" opacity=".8"/><circle cx="103" cy="75" r="5.6" fill="#ff8fbb"/><path d="M84 228q-4 -3 3 14" stroke="#f0b84a" stroke-width="1.4" fill="none" opacity=".8"/><path d="M84 228q4 1 -9 -12" stroke="#f0b84a" stroke-width="1.4" fill="none" opacity=".8"/><path d="M84 228q3 -7 -11 -1" stroke="#f0b84a" stroke-width="1.4" fill="none" opacity=".8"/><circle cx="84" cy="228" r="5.8" fill="#f0b84a"/><path d="M195 95q7 0 -7 15" stroke="#ff8fbb" stroke-width="1.4" fill="none" opacity=".8"/><path d="M195 95q0 -7 14 5" stroke="#ff8fbb" stroke-width="1.4" fill="none" opacity=".8"/><path d="M195 95q2 -2 -2 -0" stroke="#ff8fbb" stroke-width="1.4" fill="none" opacity=".8"/><circle cx="195" cy="95" r="4.7" fill="#ff8fbb"/><path d="M149 90q7 8 -0 -9" stroke="#ff8fbb" stroke-width="1.4" fill="none" opacity=".8"/><path d="M149 90q8 -4 -1 -9" stroke="#ff8fbb" stroke-width="1.4" fill="none" opacity=".8"/><path d="M149 90q6 4 -12 8" stroke="#ff8fbb" stroke-width="1.4" fill="none" opacity=".8"/><circle cx="149" cy="90" r="4.6" fill="#ff8fbb"/><path d="M87 124q-8 -4 -3 2" stroke="#ff8fbb" stroke-width="1.4" fill="none" opacity=".8"/><path d="M87 124q-8 -3 -11 -8" stroke="#ff8fbb" stroke-width="1.4" fill="none" opacity=".8"/><path d="M87 124q7 1 7 -3" stroke="#ff8fbb" stroke-width="1.4" fill="none" opacity=".8"/><circle cx="87" cy="124" r="5.8" fill="#ff8fbb"/><path d="M107 159q7 -2 9 9" stroke="#f0b84a" stroke-width="1.4" fill="none" opacity=".8"/><path d="M107 159q-1 5 9 -10" stroke="#f0b84a" stroke-width="1.4" fill="none" opacity=".8"/><path d="M107 159q-8 -0 -6 0" stroke="#f0b84a" stroke-width="1.4" fill="none" opacity=".8"/><circle cx="107" cy="159" r="5.9" fill="#f0b84a"/><path d="M51 197q-5 7 -14 -5" stroke="#9a90ff" stroke-width="1.4" fill="none" opacity=".8"/><path d="M51 197q1 -3 -9 -4" stroke="#9a90ff" stroke-width="1.4" fill="none" opacity=".8"/><path d="M51 197q3 6 10 4" stroke="#9a90ff" stroke-width="1.4" fill="none" opacity=".8"/><circle cx="51" cy="197" r="4.3" fill="#9a90ff"/><path d="M205 158q-0 -2 -11 0" stroke="#9a90ff" stroke-width="1.4" fill="none" opacity=".8"/><path d="M205 158q5 1 15 11" stroke="#9a90ff" stroke-width="1.4" fill="none" opacity=".8"/><path d="M205 158q1 9 14 -13" stroke="#9a90ff" stroke-width="1.4" fill="none" opacity=".8"/><circle cx="205" cy="158" r="5.0" fill="#9a90ff"/><path d="M170 121q6 -8 -0 6" stroke="#9a90ff" stroke-width="1.4" fill="none" opacity=".8"/><path d="M170 121q1 -6 14 -4" stroke="#9a90ff" stroke-width="1.4" fill="none" opacity=".8"/><path d="M170 121q-2 -7 -7 14" stroke="#9a90ff" stroke-width="1.4" fill="none" opacity=".8"/><circle cx="170" cy="121" r="5.9" fill="#9a90ff"/><path d="M121 111q-7 -8 -6 15" stroke="#f0b84a" stroke-width="1.4" fill="none" opacity=".8"/><path d="M121 111q-9 2 7 6" stroke="#f0b84a" stroke-width="1.4" fill="none" opacity=".8"/><path d="M121 111q9 -7 -13 -10" stroke="#f0b84a" stroke-width="1.4" fill="none" opacity=".8"/><circle cx="121" cy="111" r="6.3" fill="#f0b84a"/><path d="M161 159q6 -7 14 -3" stroke="#7ee0d0" stroke-width="1.4" fill="none" opacity=".8"/><path d="M161 159q5 2 -4 -13" stroke="#7ee0d0" stroke-width="1.4" fill="none" opacity=".8"/><path d="M161 159q2 -1 14 -9" stroke="#7ee0d0" stroke-width="1.4" fill="none" opacity=".8"/><circle cx="161" cy="159" r="6.2" fill="#7ee0d0"/><path d="M71 90q-4 -6 -14 -8" stroke="#7ee0d0" stroke-width="1.4" fill="none" opacity=".8"/><path d="M71 90q-4 -2 -10 6" stroke="#7ee0d0" stroke-width="1.4" fill="none" opacity=".8"/><path d="M71 90q7 -8 -4 13" stroke="#7ee0d0" stroke-width="1.4" fill="none" opacity=".8"/><circle cx="71" cy="90" r="5.7" fill="#7ee0d0"/><path d="M119 223q-5 0 -4 8" stroke="#f0b84a" stroke-width="1.4" fill="none" opacity=".8"/><path d="M119 223q-4 2 -9 13" stroke="#f0b84a" stroke-width="1.4" fill="none" opacity=".8"/><path d="M119 223q-5 -5 3 -4" stroke="#f0b84a" stroke-width="1.4" fill="none" opacity=".8"/><circle cx="119" cy="223" r="5.5" fill="#f0b84a"/><path d="M95 196q0 6 12 13" stroke="#f0b84a" stroke-width="1.4" fill="none" opacity=".8"/><path d="M95 196q6 5 -11 2" stroke="#f0b84a" stroke-width="1.4" fill="none" opacity=".8"/><path d="M95 196q6 -8 -1 10" stroke="#f0b84a" stroke-width="1.4" fill="none" opacity=".8"/><circle cx="95" cy="196" r="4.9" fill="#f0b84a"/><path d="M154 230q8 4 3 13" stroke="#9a90ff" stroke-width="1.4" fill="none" opacity=".8"/><path d="M154 230q7 -9 -4 8" stroke="#9a90ff" stroke-width="1.4" fill="none" opacity=".8"/><path d="M154 230q5 6 -1 11" stroke="#9a90ff" stroke-width="1.4" fill="none" opacity=".8"/><circle cx="154" cy="230" r="5.4" fill="#9a90ff"/><path d="M43 110q8 -7 -7 -8" stroke="#9a90ff" stroke-width="1.4" fill="none" opacity=".8"/><path d="M43 110q4 -8 3 -2" stroke="#9a90ff" stroke-width="1.4" fill="none" opacity=".8"/><path d="M43 110q-4 -3 6 -4" stroke="#9a90ff" stroke-width="1.4" fill="none" opacity=".8"/><circle cx="43" cy="110" r="5.2" fill="#9a90ff"/></g>
+  </g>
+  <circle cx="125" cy="150" r="108" fill="none" stroke="#8f98d8" stroke-width="2.5"/>
+  <rect x="258" y="28" width="8" height="250" rx="4" fill="#c6cbe6" fill-opacity=".25" stroke="#c6cbe6" stroke-width="1.2"/><circle cx="262" cy="40" r="1.6" fill="#e8ebff" opacity=".9"/><circle cx="262" cy="52" r="1.6" fill="#e8ebff" opacity=".9"/><circle cx="262" cy="64" r="1.6" fill="#e8ebff" opacity=".9"/><circle cx="262" cy="76" r="1.6" fill="#e8ebff" opacity=".9"/><circle cx="262" cy="88" r="1.6" fill="#e8ebff" opacity=".9"/><circle cx="262" cy="100" r="1.6" fill="#e8ebff" opacity=".9"/><circle cx="262" cy="112" r="1.6" fill="#e8ebff" opacity=".9"/><circle cx="262" cy="124" r="1.6" fill="#e8ebff" opacity=".9"/><circle cx="262" cy="136" r="1.6" fill="#e8ebff" opacity=".9"/><circle cx="262" cy="148" r="1.6" fill="#e8ebff" opacity=".9"/><circle cx="262" cy="160" r="1.6" fill="#e8ebff" opacity=".9"/><circle cx="262" cy="172" r="1.6" fill="#e8ebff" opacity=".9"/><circle cx="262" cy="184" r="1.6" fill="#e8ebff" opacity=".9"/><circle cx="262" cy="196" r="1.6" fill="#e8ebff" opacity=".9"/><circle cx="262" cy="208" r="1.6" fill="#e8ebff" opacity=".9"/><circle cx="262" cy="220" r="1.6" fill="#e8ebff" opacity=".9"/><circle cx="262" cy="232" r="1.6" fill="#e8ebff" opacity=".9"/><circle cx="262" cy="244" r="1.6" fill="#e8ebff" opacity=".9"/><circle cx="262" cy="256" r="1.6" fill="#e8ebff" opacity=".9"/><circle cx="262" cy="268" r="1.6" fill="#e8ebff" opacity=".9"/><g><path d="M302 40h10" stroke="#f0b84a" stroke-width="2" stroke-linecap="round" opacity=".85"/><path d="M228 52h-12" stroke="#f0b84a" stroke-width="2" stroke-linecap="round" opacity=".85"/><path d="M229 76h-8" stroke="#ff8fbb" stroke-width="2" stroke-linecap="round" opacity=".85"/><path d="M290 76h10" stroke="#ff8fbb" stroke-width="2" stroke-linecap="round" opacity=".85"/><path d="M293 76h15" stroke="#9a90ff" stroke-width="2" stroke-linecap="round" opacity=".85"/><path d="M277 100h8" stroke="#7ee0d0" stroke-width="2" stroke-linecap="round" opacity=".85"/><path d="M251 100h-15" stroke="#9a90ff" stroke-width="2" stroke-linecap="round" opacity=".85"/><path d="M300 100h13" stroke="#ff8fbb" stroke-width="2" stroke-linecap="round" opacity=".85"/><path d="M247 112h-12" stroke="#ff8fbb" stroke-width="2" stroke-linecap="round" opacity=".85"/><path d="M249 124h-11" stroke="#9a90ff" stroke-width="2" stroke-linecap="round" opacity=".85"/><path d="M292 124h13" stroke="#ff8fbb" stroke-width="2" stroke-linecap="round" opacity=".85"/><path d="M297 136h13" stroke="#f0b84a" stroke-width="2" stroke-linecap="round" opacity=".85"/><path d="M243 136h-8" stroke="#7ee0d0" stroke-width="2" stroke-linecap="round" opacity=".85"/><path d="M241 148h-8" stroke="#7ee0d0" stroke-width="2" stroke-linecap="round" opacity=".85"/><path d="M291 148h12" stroke="#ff8fbb" stroke-width="2" stroke-linecap="round" opacity=".85"/><path d="M291 148h7" stroke="#7ee0d0" stroke-width="2" stroke-linecap="round" opacity=".85"/><path d="M251 160h-13" stroke="#9a90ff" stroke-width="2" stroke-linecap="round" opacity=".85"/><path d="M238 160h-11" stroke="#f0b84a" stroke-width="2" stroke-linecap="round" opacity=".85"/><path d="M246 160h-16" stroke="#9a90ff" stroke-width="2" stroke-linecap="round" opacity=".85"/><path d="M285 172h9" stroke="#9a90ff" stroke-width="2" stroke-linecap="round" opacity=".85"/><path d="M232 172h-6" stroke="#9a90ff" stroke-width="2" stroke-linecap="round" opacity=".85"/><path d="M293 184h7" stroke="#ff8fbb" stroke-width="2" stroke-linecap="round" opacity=".85"/><path d="M236 196h-14" stroke="#f0b84a" stroke-width="2" stroke-linecap="round" opacity=".85"/><path d="M247 196h-6" stroke="#ff8fbb" stroke-width="2" stroke-linecap="round" opacity=".85"/><path d="M251 208h-7" stroke="#9a90ff" stroke-width="2" stroke-linecap="round" opacity=".85"/><path d="M224 208h-15" stroke="#f0b84a" stroke-width="2" stroke-linecap="round" opacity=".85"/><path d="M283 232h8" stroke="#7ee0d0" stroke-width="2" stroke-linecap="round" opacity=".85"/><path d="M235 232h-15" stroke="#7ee0d0" stroke-width="2" stroke-linecap="round" opacity=".85"/><path d="M296 244h8" stroke="#f0b84a" stroke-width="2" stroke-linecap="round" opacity=".85"/><path d="M250 244h-7" stroke="#9a90ff" stroke-width="2" stroke-linecap="round" opacity=".85"/><path d="M228 244h-10" stroke="#ff8fbb" stroke-width="2" stroke-linecap="round" opacity=".85"/><path d="M294 268h6" stroke="#7ee0d0" stroke-width="2" stroke-linecap="round" opacity=".85"/><path d="M227 268h-12" stroke="#7ee0d0" stroke-width="2" stroke-linecap="round" opacity=".85"/><path d="M301 268h10" stroke="#9a90ff" stroke-width="2" stroke-linecap="round" opacity=".85"/></g>
+  <rect x="320" y="40" width="210" height="210" rx="12" fill="#ffffff" fill-opacity=".04" stroke="#8f98d8" stroke-width="2"/>
+  <rect x="389.0" y="45" width="72" height="34" rx="6" fill="#ff8fbb" fill-opacity=".1" stroke="#ff8fbb" stroke-dasharray="4 3" opacity=".8"/>
+  <path class="trail" pathLength="1" d="M341 229C346 224 369 212 370 200C372 188 347 168 349 158C352 147 370 136 383 137C396 137 411 153 425 162C439 171 453 181 467 191C481 202 503 228 509 225C515 221 510 186 505 170C500 154 480 142 480 128C479 114 504 94 501 86C497 78 469 77 459 82C448 87 446 111 438 116C429 120 416 113 408 107C400 102 390 88 391 82C393 76 410 66 417 69C423 73 428 101 429 103C431 105 426 86 425 82" fill="none" stroke="#7ee0d0" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="341" cy="229" r="4" fill="none" stroke="#7ee0d0" stroke-width="2"/><g class="kp"><line x1="425" y1="82" x2="419" y2="91" stroke="#e8ebff" stroke-width="1.4" opacity=".85"/><line x1="425" y1="82" x2="431" y2="91" stroke="#e8ebff" stroke-width="1.4" opacity=".85"/><line x1="425" y1="82" x2="425" y2="97" stroke="#e8ebff" stroke-width="1.4" opacity=".85"/><line x1="425" y1="97" x2="425" y2="111" stroke="#e8ebff" stroke-width="1.4" opacity=".85"/><line x1="425" y1="111" x2="425" y2="128" stroke="#e8ebff" stroke-width="1.4" opacity=".85"/><line x1="419" y1="91" x2="425" y2="97" stroke="#e8ebff" stroke-width="1.4" opacity=".85"/><line x1="431" y1="91" x2="425" y2="97" stroke="#e8ebff" stroke-width="1.4" opacity=".85"/><circle cx="425" cy="82" r="3.4" fill="#7ee0d0"/><circle cx="419" cy="91" r="3.4" fill="#9a90ff"/><circle cx="431" cy="91" r="3.4" fill="#9a90ff"/><circle cx="425" cy="97" r="3.4" fill="#f0b84a"/><circle cx="425" cy="111" r="3.4" fill="#f0b84a"/><circle cx="425" cy="128" r="3.4" fill="#ff8fbb"/></g>
+  <polyline class="trail" pathLength="1" points="40,330.2 44,329.2 48,329.2 52,330.5 56,332.4 60,333.9 64,334.4 68,333.8 72,332.9 76,332.6 80,332.7 84,332.9 88,332.5 92,331.2 96,329.7 100,328.9 104,329.3 108,330.9 112,332.7 116,333.8 120,333.8 124,333.2 128,332.6 132,332.2 136,330.6 140,326.0 144,318.5 148,311.6 152,310.1 156,314.9 160,322.3 164,328.5 168,332.0 172,333.3 176,333.2 180,332.8 184,332.9 188,333.5 192,334.0 196,333.6 200,332.2 204,330.4 208,329.1 212,329.0 216,330.1 220,331.7 224,332.7 228,332.8 232,332.6 236,332.6 240,333.2 244,334.1 248,334.4 252,333.6 256,331.8 260,330.0 264,329.1 268,329.4 272,330.6 276,331.7 280,331.9 284,330.6 288,327.4 292,322.0 296,316.6 300,314.6 304,317.6 308,322.8 312,326.7 316,328.3 320,329.0 324,329.9 328,331.0 332,331.7 336,331.8 340,331.6 344,331.8 348,332.8 352,334.2 356,335.0 360,334.6 364,333.0 368,331.1 372,329.9 376,329.8 380,330.5 384,331.2 388,331.4 392,331.1 396,331.0 400,331.8 404,333.2 408,334.5 412,334.4 416,331.5 420,325.2 424,316.9 428,310.9 432,311.2 436,317.0 440,323.9 444,328.1 448,329.7 452,330.6 456,331.9 460,333.7 464,335.0 468,335.1 472,333.9 476,332.2 480,331.0 484,330.7 488,331.0 492,331.3 496,331.0 500,330.3 504,330.0 508,330.7 512,332.3 516,334.1 520,335.1 524,334.7 528,333.4" fill="none" stroke="#7ee0d0" stroke-width="2" stroke-linejoin="round"/><g class="kp"><path d="M40 346H530" stroke="#6f7ad0" stroke-width="1" opacity=".25"/><rect x="60" y="342" width="40" height="9" rx="3" fill="#7ee0d0"/><rect x="210" y="342" width="34" height="9" rx="3" fill="#7ee0d0"/><rect x="380" y="342" width="44" height="9" rx="3" fill="#7ee0d0"/><path d="M40 360H530" stroke="#6f7ad0" stroke-width="1" opacity=".25"/><rect x="104" y="356" width="22" height="9" rx="3" fill="#ff8fbb"/><rect x="250" y="356" width="20" height="9" rx="3" fill="#ff8fbb"/><rect x="430" y="356" width="22" height="9" rx="3" fill="#ff8fbb"/><path d="M40 374H530" stroke="#6f7ad0" stroke-width="1" opacity=".25"/><rect x="135" y="370" width="26" height="9" rx="3" fill="#f0b84a"/><rect x="285" y="370" width="30" height="9" rx="3" fill="#f0b84a"/><rect x="462" y="370" width="34" height="9" rx="3" fill="#f0b84a"/><path d="M40 388H530" stroke="#6f7ad0" stroke-width="1" opacity=".25"/><rect x="170" y="384" width="16" height="9" rx="3" fill="#9a90ff"/><rect x="330" y="384" width="40" height="9" rx="3" fill="#9a90ff"/><rect x="498" y="384" width="24" height="9" rx="3" fill="#9a90ff"/></g>
+  
+</svg>
   <div class="in">
-    <h1>Sameekshya Kar</h1>
-    <p>Life sciences student working in neuroscience. Scientific intern at the Institute of Science and Technology Austria (ISTA), Vienna.</p>
+    <h1>Sameekshya<br>Kar</h1>
+    <p>I study how neural circuits drive innate behavior, using advanced experimental techniques. Scientific intern at the Institute of Science and Technology Austria (ISTA), Vienna.</p>
     <div class="btns">
-      <a class="btn main" href="CV.pdf">Download CV</a>
+      <a class="btn main" href="research.html">See my research</a>
+      <a class="btn" href="CV.pdf">Download CV</a>
       <a class="btn" href="https://www.linkedin.com/in/sameekshya-kar-9797a11ba" rel="noopener">LinkedIn</a>
       <a class="btn" href="https://github.com/sameekshya12" rel="noopener">GitHub</a>
     </div>
   </div>
 </header>
-
 <main>
-<section id="research">
-  <h2>Research experience</h2>
-  <div class="grid">
-    <article class="card now">
-      <span class="chip">Oct 2026 – Jul 2027</span>
-      <h3>Scientific internship</h3>
-      <p class="where">ISTA, Vienna, Austria. Advisor: Dr. Amelia Douglass</p>
-      <ul>
-        <li>Investigating longitudinal behavioral responses to chronic social defeat stress, focusing on individual variation in defensive and agonistic behaviors.</li>
-        <li>Analyzing behavioral recordings with DeepLabCut and computational approaches to quantify behavioral trajectories and stress-related changes, with future integration of neural data.</li>
-      </ul>
-    </article>
-    <article class="card">
-      <span class="chip">Aug 2024 – Jul 2026</span>
-      <h3>Master’s thesis project</h3>
-      <p class="where">NISER, Bhubaneswar, India. Advisor: Dr. Praful Singru</p>
-      <ul>
-        <li>Investigating the neuropeptidergic regulation of energy homeostasis in the dorsomedial hypothalamic nucleus (DMH).</li>
-        <li>Studied the neuronal distribution of CART and α-MSH in the DMH through immunohistochemistry in various energy states.</li>
-        <li>Performed retrograde tracing to identify the origins of CART projections in the DMH.</li>
-        <li>Examining the crosstalk between these neuropeptides and the effect of intra-nuclear CART injection on feeding behavior.</li>
-      </ul>
-    </article>
-    <article class="card">
-      <span class="chip">Jun – Sep 2025</span>
-      <h3>Summer research internship</h3>
-      <p class="where">Biozentrum, University of Basel, Switzerland. Advisor: Prof. Silvia Arber</p>
-      <ul>
-        <li>Investigated the role of inhibition in brainstem neural circuits underlying skilled forelimb movement.</li>
-        <li>Introduced a pipeline for neuronal morphology reconstruction in Imaris to sample the diversity of the GABAergic neuronal population.</li>
-        <li>Analyzed Neuropixels and behavioral recordings from skilled forelimb tasks using SpikeInterface and DeepLabCut.</li>
-        <li>Learned ex vivo patch clamp electrophysiology, stereotaxic surgery for Neuropixels implantation and behavioral experiments.</li>
-      </ul>
-    </article>
-    <article class="card">
-      <span class="chip">May – Aug 2024</span>
-      <h3>Khorana Program summer internship</h3>
-      <p class="where">St. Jude Children’s Research Hospital, Tennessee, USA. Advisor: Dr. Lindsay Schwarz</p>
-      <ul>
-        <li>Studied the role of norepinephrine signalling in the growth and spread of pediatric Diffuse Midline Glioma (DMG) using rodent models.</li>
-        <li>Gained hands-on experience with immunofluorescence, brain clearing, in vitro cell culture, behavioral studies and genotyping.</li>
-        <li>Learned to manage and analyze biological datasets, and gave a seminar talk with a tutorial session to high school students in the Research Immersion Program.</li>
-      </ul>
-    </article>
+<section id="about" class="about">
+  <h2>About</h2>
+  <p>I am interested in how neural circuits generate innate behaviors, such as defensive, agonistic and feeding behaviors, and in the experimental techniques used to study them.</p>
+  <p>My training so far spans hypothalamic circuits and energy homeostasis at NISER, brainstem circuits for skilled movement at the University of Basel, and individual differences in stress-related behavior at ISTA. I combine anatomy, electrophysiology, behavior and computational analysis.</p>
+</section>
+<section id="study">
+  <h2>What I study</h2>
+  <div class="study">
+    <div class="card"><h3>Innate behavior</h3><p>How defensive, agonistic and feeding behaviors are generated, and how they vary between individuals.</p></div>
+    <div class="card"><h3>Neural circuits</h3><p>How hypothalamic and brainstem circuits control physiology, behavior and movement.</p></div>
+    <div class="card"><h3>Experimental techniques</h3><p>Neuroanatomical tracing and immunohistochemistry, electrophysiology and Neuropixels recordings, behavioral tracking with DeepLabCut, and computational analysis.</p></div>
   </div>
 </section>
-
-<section id="education">
-  <h2>Education</h2>
-  <div class="edu">
-    <div class="e"><span class="d">Jul 2026</span><h3>Integrated MSc, Life Sciences major, Chemistry minor</h3><div class="where">NISER, Bhubaneswar. CGPA 9.40</div></div>
-    <div class="e"><span class="d">Jul 2021</span><h3>All India Senior School Certificate Examination, CBSE</h3><div class="where">DAV Public School, NTPC TTPS, Talcher Thermal. 95.2%</div></div>
-    <div class="e"><span class="d">May 2019</span><h3>All India Secondary School Examination, CBSE</h3><div class="where">DAV Public School, NTPC TTPS, Talcher Thermal. 96.8%</div></div>
-  </div>
-</section>
-
-<section id="awards">
-  <h2>Awards and honors</h2>
-  <div class="tiles">
-    <div class="tile big"><b>GATE XL: AIR 3</b>GATE Life Sciences (XL), All India Rank 3 (2024)</div>
-    <div class="tile big"><b>CSIR NET: AIR 34</b>CSIR NET Life Sciences, JRF and LS qualified (June 2026)</div>
-    <div class="tile"><b>2021–2026</b>DISHA Fellowship, Department of Atomic Energy, Govt. of India</div>
-    <div class="tile"><b>2024</b>Khorana Scholar, DBT India, IUSSTF and WINStep Forward</div>
-    <div class="tile"><b>2025</b>Abhiprajna National Runner’s up, IISER Tirupati</div>
-    <div class="tile"><b>2024 and 2023</b>Academic Excellence Award for highest GPA, NISER (Semesters 6 and 4)</div>
-    <div class="tile"><b>2024</b>Mimamsa Zonal Topper, IISER Pune</div>
-    <div class="tile"><b>2023</b>Topper, Neurobiology course (NPTEL, IIT Kanpur)</div>
-    <div class="tile"><b>2023</b>Mimamsa, top 10 girls-only team, IISER Pune</div>
-    <div class="tile"><b>2021</b>KVPY, All India Rank 113 (SB stream), IISc Bangalore</div>
-    <div class="tile"><b>2021</b>NEST, All India Rank 296, NISER and CEBS</div>
-  </div>
-</section>
-
-<section id="workshops">
-  <h2>Workshops</h2>
-  <details><summary>Computational Approaches to Memory and Plasticity (CAMP)<span>Jul 2026</span></summary><p>IISER Pune, India. Selected for CAMP 2026, a 15-day course on theoretical and computational approaches to memory, plasticity and neural network dynamics, with lectures, tutorials and projects on neural circuits.</p></details>
-  <details><summary>Multiscale Modeling with MOOSE<span>Sep 2025</span></summary><p>CHINTA, TCG-CREST and NCBS, Kolkata, India. One of 20 participants selected to learn neuronal modelling with MOOSE, simulating systems from subcellular processes to single neurons, circuits and large networks.</p></details>
-  <details><summary>Skill-Enhancement Workshop for Under-Represented Groups in Education<span>Dec 2024</span></summary><p>IISER Pune, India. One of the top 25 participants. Trained in PCR, gene cloning, qPCR assay standardization, RNA extraction, SDS-PAGE and Western blotting.</p></details>
-  <details><summary>EMBO Workshop on Neuropeptides and Behavioral Flexibility<span>Dec 2024</span></summary><p>NISER, Bhubaneswar, India. Organized, volunteered and participated in this international workshop on the roles of neuropeptides in signaling, behavior and therapeutic potential.</p></details>
-  <details><summary>Hands-on Workshop on Zebrafish Techniques<span>Sep 2023</span></summary><p>CSIR-Institute of Genomics and Integrative Biology, New Delhi, India. One of the top 15 participants. Covered husbandry, animal ethics, genetic manipulation, microinjections, genome editing, RNA in situ hybridization, drug treatments, dissection and disease modeling.</p></details>
-  <details><summary>Workshop on Immunohistochemistry and Immunocytochemistry<span>Jul 2023</span></summary><p>National Institute of Animal Biotechnology, Hyderabad, India. One of 25 participants selected. Covered sample collection, tissue sectioning, antibody staining and image analysis.</p></details>
-  <details><summary>Physics of Life, Monsoon School<span>Jun 2023</span></summary><p>National Centre for Biological Sciences, Bangalore, India. Selected among the top 50 students in the country. With five colleagues, worked on “Resilience of Gene Network Cores to Perturbations in the Periphery” under Dr. Mukund Thattai, Dr. Shachi Gosavi, Dr. Shaon Chakrabarti and Dr. Archishman Raju.</p></details>
-</section>
-
-<section id="skills">
-  <h2>Skills</h2>
-  <div class="skills">
-    <div class="card"><h3>Computational</h3><div class="tags"><span>Python</span><span>R</span><span>MATLAB</span><span>LaTeX</span><span>DeepLabCut</span><span>Bonsai</span><span>ImageJ</span><span>Imaris</span><span>GraphPad Prism</span><span>Dataset management</span><span>Electrophysiology data processing</span></div></div>
-    <div class="card"><h3>Neuroscience and behavior</h3><div class="tags"><span>Immunohistochemistry</span><span>Stereotaxic surgery</span><span>Rodent handling</span><span>Patch clamp electrophysiology</span><span>Neuropixels recording</span><span>Behavioral analysis</span></div></div>
-    <div class="card"><h3>Imaging</h3><div class="tags"><span>Confocal microscopy</span><span>Light-sheet microscopy</span><span>iDISCO brain clearing</span><span>Cryostat and microtome sectioning</span></div></div>
-    <div class="card"><h3>Molecular biology</h3><div class="tags"><span>Cell culture</span><span>qPCR</span><span>cDNA synthesis</span><span>Western blotting</span><span>Cloning and transformation</span><span>DNA/RNA isolation</span></div></div>
-    <div class="card"><h3>Languages</h3><div class="tags"><span>English (TOEFL iBT 116/120)</span><span>Hindi (fluent)</span><span>Odia (native)</span><span>German (beginner)</span></div></div>
+<section id="explore">
+  <h2>Explore</h2>
+  <div class="links">
+    <a class="card" style="--c:var(--violet)" href="research.html"><h3>Research</h3><p>Four research positions across India, Switzerland, the USA and Austria.</p><span>Read more</span></a>
+    <a class="card" style="--c:var(--teal)" href="education.html"><h3>Education</h3><p>Integrated MSc in Life Sciences at NISER, Bhubaneswar.</p><span>Read more</span></a>
+    <a class="card" style="--c:var(--amber)" href="awards.html"><h3>Awards</h3><p>Fellowships, national ranks and academic honors.</p><span>Read more</span></a>
+    <a class="card" style="--c:var(--rose)" href="training.html"><h3>Workshops and skills</h3><p>Courses in computational neuroscience, modeling and lab techniques, and the tools I use.</p><span>Read more</span></a>
   </div>
 </section>
 </main>
